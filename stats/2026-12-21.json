@@ -1,6 +1,6 @@
 {
   "day": "2026-12-21",
-  "page_view": 155,
+  "page_view": 162,
   "add_to_cart": 1,
   "whatsapp_click": 0,
   "products": {
@@ -8,13 +8,13 @@
     "p1": 7,
     "p6": 1,
     "p2": 1,
-    "p4": 6
+    "p4": 9
   },
   "categories": {},
   "pages": {
     "home": 68,
-    "product": 9,
-    "products": 18,
+    "product": 10,
+    "products": 21,
     "offers": 5,
     "product/p1": 8,
     "contact": 4,
@@ -22,7 +22,7 @@
     "c/cleaning": 1,
     "category/cleaning": 5,
     "product/p2": 1,
-    "index": 9,
+    "index": 12,
     "about": 4,
     "wholesale": 6,
     "policies": 2,
