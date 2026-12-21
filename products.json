@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-21T06:20:20.323Z",
+  "updatedAt": "2026-12-21T06:20:29.652Z",
   "products": [
     {
       "id": "p1797834020077",
       "name": "تجربة QA — امسحني",
       "cat": "منتجات العناية",
       "img": "https://cdn.jsdelivr.net/gh/emmara518/mai-luster-data@main/img/1797834018369.jpg",
-      "retail": 1,
+      "retail": 2,
       "wholesale": 1,
       "bulk": null,
       "unit": "",
