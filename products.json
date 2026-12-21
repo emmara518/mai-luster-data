@@ -1,0 +1,17 @@
+{
+  "updatedAt": "2026-12-21T01:06:38.292Z",
+  "products": [
+    {
+      "id": "zz-test-1",
+      "name": "منتج اختبار (هيتشال)",
+      "cat": "منتجات النظافة",
+      "img": "img/luster/icon-clean.png",
+      "retail": 10,
+      "wholesale": null,
+      "bulk": null,
+      "unit": "قطعة",
+      "desc": "منتج تجريبي للاختبار فقط — هيتشال بعد التأكد.",
+      "active": true
+    }
+  ]
+}
