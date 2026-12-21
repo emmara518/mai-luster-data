@@ -1,7 +1,7 @@
 {
   "day": "2026-12-21",
-  "page_view": 77,
-  "add_to_cart": 0,
+  "page_view": 79,
+  "add_to_cart": 1,
   "whatsapp_click": 0,
   "products": {
     "p3": 1,
@@ -9,9 +9,9 @@
   },
   "categories": {},
   "pages": {
-    "home": 58,
+    "home": 59,
     "product": 1,
-    "products": 3,
+    "products": 4,
     "offers": 4,
     "product/p1": 8,
     "contact": 1,
