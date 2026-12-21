@@ -1,14 +1,15 @@
 {
   "day": "2026-12-21",
-  "page_view": 48,
+  "page_view": 49,
   "add_to_cart": 0,
   "whatsapp_click": 0,
   "products": {
-    "p3": 1
+    "p3": 1,
+    "p1": 1
   },
   "categories": {},
   "pages": {
-    "home": 40,
+    "home": 41,
     "product": 1,
     "products": 2,
     "offers": 4,
