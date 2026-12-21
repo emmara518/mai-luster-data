@@ -1,19 +1,21 @@
 {
   "day": "2026-12-21",
-  "page_view": 63,
+  "page_view": 70,
   "add_to_cart": 0,
   "whatsapp_click": 0,
   "products": {
     "p3": 1,
-    "p1": 3
+    "p1": 6
   },
   "categories": {},
   "pages": {
-    "home": 49,
+    "home": 52,
     "product": 1,
     "products": 3,
     "offers": 4,
-    "product/p1": 5,
-    "contact": 1
+    "product/p1": 7,
+    "contact": 1,
+    "faq": 1,
+    "c/cleaning": 1
   }
 }
