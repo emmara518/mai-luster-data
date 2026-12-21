@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-21T05:46:05.582Z",
+  "updatedAt": "2026-12-21T05:46:14.488Z",
   "products": [
     {
       "id": "p2",
       "name": "فلتر تنقية الهواء",
       "cat": "منتجات النظافة",
       "img": "img/p2.webp",
-      "retail": 125,
+      "retail": 129,
       "wholesale": null,
       "bulk": null,
       "unit": "",
