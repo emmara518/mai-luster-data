@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T06:20:46.413Z",
+  "updatedAt": "2026-12-21T06:21:11.753Z",
   "products": [
     {
       "id": "p2",
@@ -23,7 +23,7 @@
       "bulk": null,
       "unit": "",
       "desc": "",
-      "active": true
+      "active": false
     },
     {
       "id": "p3",
