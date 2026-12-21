@@ -1,6 +1,6 @@
 {
   "day": "2026-12-21",
-  "page_view": 98,
+  "page_view": 112,
   "add_to_cart": 1,
   "whatsapp_click": 0,
   "products": {
@@ -13,14 +13,20 @@
   "pages": {
     "home": 68,
     "product": 2,
-    "products": 8,
-    "offers": 4,
+    "products": 9,
+    "offers": 5,
     "product/p1": 8,
-    "contact": 1,
-    "faq": 1,
+    "contact": 2,
+    "faq": 3,
     "c/cleaning": 1,
-    "category/cleaning": 3,
+    "category/cleaning": 4,
     "product/p2": 1,
-    "index": 1
+    "index": 2,
+    "about": 1,
+    "wholesale": 2,
+    "policies": 1,
+    "cart": 1,
+    "category/fragrance": 1,
+    "nope-xyz": 1
   }
 }
