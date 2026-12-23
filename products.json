@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:46:48.282Z",
+  "updatedAt": "2026-12-23T23:47:15.816Z",
   "products": [
     {
       "id": "p57",
@@ -474,6 +474,19 @@
       "name": "معطر جو Rosetta",
       "cat": "المعطرات",
       "img": "img/p17.webp",
+      "retail": 85,
+      "wholesale": null,
+      "bulk": null,
+      "unit": "",
+      "desc": "منظف ومعطر جو نقي جاهز للاستخدام والرش",
+      "active": true,
+      "best": false
+    },
+    {
+      "id": "p79",
+      "name": "معطر جو العالمية",
+      "cat": "المعطرات",
+      "img": "img/p79.webp",
       "retail": 85,
       "wholesale": null,
       "bulk": null,
@@ -1007,19 +1020,6 @@
       "name": "معطر جو Musk",
       "cat": "المعطرات",
       "img": "img/p78.webp",
-      "retail": 85,
-      "wholesale": null,
-      "bulk": null,
-      "unit": "",
-      "desc": "منظف ومعطر جو نقي جاهز للاستخدام والرش",
-      "active": true,
-      "best": false
-    },
-    {
-      "id": "p79",
-      "name": "معطر جو العالمية",
-      "cat": "المعطرات",
-      "img": "img/p79.webp",
       "retail": 85,
       "wholesale": null,
       "bulk": null,
