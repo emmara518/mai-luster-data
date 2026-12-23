@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:48:58.824Z",
+  "updatedAt": "2026-12-23T23:49:17.565Z",
   "products": [
     {
       "id": "p57",
@@ -574,6 +574,19 @@
       "best": false
     },
     {
+      "id": "p77",
+      "name": "معطر جو Oud",
+      "cat": "المعطرات",
+      "img": "img/p77.webp",
+      "retail": 85,
+      "wholesale": null,
+      "bulk": null,
+      "unit": "",
+      "desc": "منظف ومعطر جو نقي جاهز للاستخدام والرش",
+      "active": true,
+      "best": false
+    },
+    {
       "id": "p2",
       "name": "فلتر تنقية الهواء",
       "cat": "منتجات النظافة",
@@ -1020,19 +1033,6 @@
       "name": "معطر جو Velora",
       "cat": "المعطرات",
       "img": "img/p76.webp",
-      "retail": 85,
-      "wholesale": null,
-      "bulk": null,
-      "unit": "",
-      "desc": "منظف ومعطر جو نقي جاهز للاستخدام والرش",
-      "active": true,
-      "best": false
-    },
-    {
-      "id": "p77",
-      "name": "معطر جو Oud",
-      "cat": "المعطرات",
-      "img": "img/p77.webp",
       "retail": 85,
       "wholesale": null,
       "bulk": null,
